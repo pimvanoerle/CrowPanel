@@ -1,5 +1,5 @@
 funasr
-modelscope==1.17.1
+modelscope==1.27.0
 numpy<=1.26.4
 soundfile
 torch<=2.3
