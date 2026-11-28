@@ -4,7 +4,7 @@ numpy<=1.26.4
 soundfile
 torch<=2.3
 torchaudio
-datasets==2.21.0
+datasets==5.0.1
 loguru
 addict
 pillow
